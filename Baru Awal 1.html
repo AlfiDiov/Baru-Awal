@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Paparan Radiasi</title>
+
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>SIMULASI RADIASI</h1>
+
+  <!-- MENU -->
+  <div id="menuAwal">
+
+    <button onclick="menuTetap()">Tetap</button>
+    <button onclick="lanjut()">Lanjut</button>
+
+  </div>
+
+  <!-- SETTING -->
+  <div id="settingBox" class="hidden">
+
+    <h2>Pengaturan Pengukuran</h2>
+
+    <label>Jarak Paparan (meter)</label>
+
+    <input type="range"
+           min="1"
+           max="20"
+           value="5"
+           id="jarakSlider">
+
+    <p id="jarakText">5 meter</p>
+
+    <label>Waktu Paparan (detik)</label>
+
+    <input type="range"
+           min="1"
+           max="60"
+           value="10"
+           id="waktuSlider">
+
+    <p id="waktuText">10 detik</p>
+
+    <button onclick="mulaiSimulasi()">
+      Mulai Simulasi
+    </button>
+
+  </div>
+
+  <!-- ANIMASI -->
+  <div id="animasiBox" class="hidden">
+
+    <h2>Proses Paparan</h2>
+
+    <div class="arena">
+
+      <div class="sumber"></div>
+
+      <div class="gelombang"></div>
+
+      <div class="manusia"></div>
+\
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <p id="timerText">0 detik</p>
+
+  </div>
+
+  <!-- HASIL -->
+  <div id="hasilBox" class="hidden">
+
+    <h2>HASIL PENGUKURAN</h2>
+
+    <p id="hasilWaktu"></p>
+
+    <p id="hasilDosis"></p>
+
+    <p id="hasilJenis"></p>
+
+    <p id="hasilStatus"></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
